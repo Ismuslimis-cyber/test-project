@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ $product->name }}</title>
+    <meta name="description" content="Подробная информация о товаре {{ $product->name }}. Купить по выгодной цене.">
     <style>
         body {
             font-family: Arial, sans-serif;

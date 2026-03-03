@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Каталог товаров</title>
+    <meta name="description" content="Каталог товаров с удобной фильтрацией, сортировкой и категориями.">
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -129,7 +130,7 @@
                 <a href="{{ request()->fullUrlWithQuery(['sort' => 'name', 'dir' => 'desc', 'page' => 1]) }}">По названию &darr;</a>
 
                 <span style="margin-left: 20px;">Кол-во товаров на странице:</span>
-                @foreach([6, 12, 18] as $size)
+                @foreach([6, 12, 18, 24] as $size)
                     <a href="{{ request()->fullUrlWithQuery(['per_page' => $size, 'page' => 1]) }}" style="{{ $perPage == $size ? 'font-weight: bold; color: black; text-decoration: none;' : '' }}">{{ $size }}</a>
                     @if(!$loop->last) | @endif
                 @endforeach
