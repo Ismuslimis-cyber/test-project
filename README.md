@@ -11,7 +11,7 @@
 1. **Подготовка окружения и запуск инфраструктуры**:
    ```bash
    cp .env.example .env
-   docker-compose up -d --build
+   docker-compose up -d
    ```
 
 2. **Установка зависимостей и генерация ключа**:
